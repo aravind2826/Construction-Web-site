@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Circular container or transparent -->
+  
+  <!-- Stylish RK Monogram -->
+  <text x="50" y="150" font-family="serif" font-size="100" font-weight="bold" fill="#000">R</text>
+  <text x="110" y="150" font-family="serif" font-size="100" font-weight="bold" fill="#000">K</text>
+  
+  <!-- Stylized Trident (Trishul) Icon intertwined or above -->
+  <path d="M100,20 C100,20 80,50 80,80 L95,80 L95,130 L105,130 L105,80 L120,80 C120,50 100,20 100,20 Z" fill="#000"/>
+  <!-- Simple crescent moon shape indication -->
+  <path d="M110,40 Q130,40 130,60" fill="none" stroke="#000" stroke-width="5"/>
+  
+  <!-- Decorative curve under RK -->
+  <path d="M40,160 Q100,180 160,160" fill="none" stroke="#000" stroke-width="3"/>
+</svg>
